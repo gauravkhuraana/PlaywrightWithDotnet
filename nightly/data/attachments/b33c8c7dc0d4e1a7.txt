@@ -1,0 +1,3 @@
+[10:42:58 INF] --- BEGIN Tests.UI.ScenariosPageTests(Firefox).Scenarios_Page_Loads_Successfully ---
+[10:42:59 INF] Navigating to #/scenarios
+[10:43:00 INF] --- END Tests.UI.ScenariosPageTests(Firefox).Scenarios_Page_Loads_Successfully [Passed] ---
