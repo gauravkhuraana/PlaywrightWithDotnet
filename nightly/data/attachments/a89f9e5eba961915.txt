@@ -1,0 +1,4 @@
+[18:11:33 INF] --- BEGIN Tests.E2E.UiAndApiJourneyTests(Chromium).Ui_And_Api_Are_Both_Available ---
+[18:11:36 INF] [2e512412c5e8415ebe7c2625ba474ebd] Get https://gauravkhurana.com/practise-api/
+[18:11:36 INF] [2e512412c5e8415ebe7c2625ba474ebd] -> 200 OK in 104ms
+[18:11:36 INF] --- END Tests.E2E.UiAndApiJourneyTests(Chromium).Ui_And_Api_Are_Both_Available [Passed] ---
