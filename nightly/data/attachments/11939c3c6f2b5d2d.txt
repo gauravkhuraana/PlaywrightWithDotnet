@@ -1,0 +1,4 @@
+[02:36:49 INF] --- BEGIN Tests.Api.HealthTests.Root_Endpoint_Returns_Successful_Response ---
+[02:36:49 INF] [578fca24e3cf48079e36ae737ba6ea1c] Get https://gauravkhurana.com/practise-api/
+[02:36:49 INF] [578fca24e3cf48079e36ae737ba6ea1c] -> 200 OK in 10ms
+[02:36:49 INF] --- END Tests.Api.HealthTests.Root_Endpoint_Returns_Successful_Response [Passed] ---

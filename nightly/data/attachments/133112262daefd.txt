@@ -1,0 +1,4 @@
+[02:36:33 INF] --- BEGIN Tests.UI.QualityGateTests(Chromium).Accessibility_Scan_Reports_No_Critical_Violations ---
+[02:36:33 INF] Navigating to #/scenarios
+[02:36:34 INF] Running Axe accessibility scan
+[02:36:35 INF] --- END Tests.UI.QualityGateTests(Chromium).Accessibility_Scan_Reports_No_Critical_Violations [Passed] ---
