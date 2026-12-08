@@ -1,0 +1,4 @@
+[12:28:21 INF] --- BEGIN Tests.UI.QualityGateTests(Firefox).Visual_Baseline_For_Scenarios_Page ---
+[12:28:22 INF] Navigating to #/scenarios
+[12:28:23 INF] Visual baseline created for Visual_Baseline_For_Scenarios_Page
+[12:28:24 INF] --- END Tests.UI.QualityGateTests(Firefox).Visual_Baseline_For_Scenarios_Page [Passed] ---

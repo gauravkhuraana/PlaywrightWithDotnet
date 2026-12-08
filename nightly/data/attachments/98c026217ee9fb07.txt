@@ -1,0 +1,4 @@
+[12:28:33 INF] --- BEGIN Tests.Api.PractiseApiTests.Custom_Headers_Are_Sent ---
+[12:28:33 INF] [ccc7c5364d0b41d48da9dc6710aa6bd7] Get https://gauravkhurana.com/practise-api/
+[12:28:33 INF] [ccc7c5364d0b41d48da9dc6710aa6bd7] -> 200 OK in 17ms
+[12:28:33 INF] --- END Tests.Api.PractiseApiTests.Custom_Headers_Are_Sent [Passed] ---
