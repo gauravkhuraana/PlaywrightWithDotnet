@@ -1,0 +1,4 @@
+[16:09:23 INF] --- BEGIN Tests.Api.HealthTests.Correlation_Id_Is_Generated_When_Not_Supplied ---
+[16:09:23 INF] [b2a8737507784c788e2d4c33c042c8e2] Get https://gauravkhurana.com/practise-api/
+[16:09:23 INF] [b2a8737507784c788e2d4c33c042c8e2] -> 200 OK in 114ms
+[16:09:24 INF] --- END Tests.Api.HealthTests.Correlation_Id_Is_Generated_When_Not_Supplied [Passed] ---
