@@ -1,0 +1,4 @@
+[08:05:42 INF] --- BEGIN Tests.Api.PractiseApiTests.Get_With_Query_Parameters_Builds_Correct_Url ---
+[08:05:42 INF] [4bcb9869eee04d6f92da3a5ea0e7d97e] Get https://gauravkhurana.com/practise-api/?q=ping&page=1
+[08:05:42 INF] [4bcb9869eee04d6f92da3a5ea0e7d97e] -> 200 OK in 10ms
+[08:05:42 INF] --- END Tests.Api.PractiseApiTests.Get_With_Query_Parameters_Builds_Correct_Url [Passed] ---
