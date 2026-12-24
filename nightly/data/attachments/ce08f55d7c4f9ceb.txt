@@ -1,0 +1,4 @@
+[07:59:09 INF] --- BEGIN Tests.Api.PractiseApiTests.Post_With_Json_Body_Includes_Content_Type ---
+[07:59:09 INF] [7be8f4db28844a97a9941c7e2da6cb06] Post https://gauravkhurana.com/practise-api/
+[07:59:09 INF] [7be8f4db28844a97a9941c7e2da6cb06] -> 405 Method Not Allowed in 12ms
+[07:59:09 INF] --- END Tests.Api.PractiseApiTests.Post_With_Json_Body_Includes_Content_Type [Passed] ---
