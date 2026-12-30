@@ -1,0 +1,3 @@
+[08:46:01 INF] --- BEGIN Tests.UI.ScenariosPageTests(Chromium).Scenarios_Page_Loads_Successfully ---
+[08:46:01 INF] Navigating to #/scenarios
+[08:46:02 INF] --- END Tests.UI.ScenariosPageTests(Chromium).Scenarios_Page_Loads_Successfully [Passed] ---
